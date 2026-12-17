@@ -180,7 +180,6 @@ function openModal(title, text, image) {
         modalImage.hidden = false;
     } else {
         modalImage.hidden = true;
-        modalImage.removeAttribute("src");
     }
 
     modal.showModal();
